@@ -43,7 +43,7 @@ Créer la page popup.html avec un texte Hello world :
 
 **CONSTATER**
 
-# Au clic sur un bouton, les balises <a href=””> dans une page de résultats deviennent inactives
+# Au clic sur un bouton, les balises ```<a href=””>``` dans une page de résultats deviennent inactives
 
 Supprimer le texte hello world!
 
