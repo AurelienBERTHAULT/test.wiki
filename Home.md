@@ -1,8 +1,10 @@
-# Commencer par créer une extension HelloWorld
+# Commencer par créer une extension "HelloWorld"
 
-Créer un dossier vide “extension” sur le bureau
+Créer un dossier vide ```extension``` sur le bureau
 
 Le glisser-déposer dans la page chrome://extensions
+
+**CONSTATER**
 
 Ouvrir le nouveau dossier dans sublime
 
@@ -17,7 +19,7 @@ Y copier les trois lignes obligatoires :
 }
 ```
 
-Retourner sur la page des extensions et recharger
+**CONSTATER**
 
 Définir une browser_action avec : "default_popup": "popup.html" : 
 ```json
@@ -38,6 +40,8 @@ Créer la page popup.html avec un texte Hello world :
 	</body>
     </html>
 ```
+
+**CONSTATER**
 
 # Au clic sur un bouton, les balises <a href=””> dans une page de résultats deviennent inactives
 
@@ -76,7 +80,7 @@ Compléter le popup.js (à la place du "//TODO") :
 chrome.extension.getBackgroundPage().handleButtonClick();
 ```
 
-Ajouter la fonction handleButtonClick() dans le background : 
+Ajouter la fonction handleButtonClick() dans le fichier ```background.js``` : 
 ```javascript
 function handleButtonClick(){
     chrome.tabs.executeScript(null, {file:"disableLink.js", runAt:"document_end"})
@@ -92,7 +96,7 @@ for (var i = 0; i < anchors.length; i++) {
 }
 ```
 
-Recharger l’extension et **FAIL**
+**CONSTATER** le **FAIL**
 
 Mettre les bonnes permissions : 
 ```json
@@ -102,7 +106,7 @@ Mettre les bonnes permissions :
     ],
 ```
 
-Recharger et **SUCCESS**
+**CONSTATER** le **SUCCESS**
 
 # L’extension affiche le nombre de liens désactivés cette fois-ci
 
@@ -134,7 +138,7 @@ chrome.runtime.onMessage.addListener(
 );
 ```
 
-Recharger et **FAIL console.log()** mais **SUCCESS**
+**CONSTATER** le **FAIL console.log()** puis le **SUCCESS**
 
 # L’extension affiche également le nombre de liens désactivés les fois précédentes
 
@@ -220,6 +224,8 @@ function buildHistory(myHistory) {
 }
 ```
 
+**CONSTATER** le fail du retrieve à l'ouverture de l'extension
+
 Lancer la récupération de l'historique depuis le storage : 
 ```javascript
 window.onload = function() {
@@ -238,6 +244,8 @@ function retrieveHistoryFromStorage(){
 	});
 }
 ``` 
+
+**CONSTATER**
 
 # Une page d’options permet de réinitialiser l’affichage de l’historique 
 
@@ -285,3 +293,5 @@ function resetHistory(){
 	document.getElementById("history").innerHTML = '';
 }
 ```
+
+**CONSTATER**
