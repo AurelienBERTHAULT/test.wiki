@@ -8,14 +8,14 @@ Le glisser-déposer dans la page chrome://extensions
 
 Ouvrir le nouveau dossier dans sublime
 
-Créer un fichier manifest.json
+Créer un fichier ```manifest.json```
 
 Y copier les trois lignes obligatoires : 
 ```json
 {
    "manifest_version": 2,
    "name": "My Extension",
-   "version": "1.0.0",
+   "version": "1.0.0"
 }
 ```
 
