@@ -258,7 +258,7 @@ Création de la nouvelle page ```options.html``` :
 ```html
 <html>
 	<head>
-		<script src="option.js"></script>
+		<script src="options.js"></script>
 	</head>
 	
 	<body>
