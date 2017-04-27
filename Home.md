@@ -36,7 +36,7 @@ Créer la page popup.html avec un texte Hello world :
 	<head></head>
 	
 	<body>
-	    <button id="disableLinksButton">Disable links</button>
+	    <p>Hello world!</p>
 	</body>
     </html>
 ```
