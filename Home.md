@@ -140,7 +140,7 @@ chrome.runtime.onMessage.addListener(
 
 **CONSTATER** le **FAIL console.log()** puis le **SUCCESS**
 
-# L’extension affiche également le nombre de liens désactivés les fois précédentes
+# L’extension affiche l’historique des désactivations
 
 Ajouter une liste vide au fichier ```popup.html``` : 
 ```html
