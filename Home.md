@@ -108,7 +108,7 @@ Mettre les bonnes permissions :
 
 **CONSTATER** le **SUCCESS**
 
-# L’extension affiche le nombre de liens désactivés cette fois-ci
+# Le nombre de liens désactivés remonte vers l’extension
 
 Ajouter la fin du disablelink : 
 ```javascript
